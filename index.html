@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fit</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to [FIT]</h1>
+        <p>Your journey to [describe what your brand offers] starts here.</p>
+        <a href="#services" class="cta-button">Explore Our Services</a>
+    </div>
+</section>
+    <header>
+        <h1>Fit</h1>
+        <p>Your daily dose of fitness tips and bulking advice</p>
+    </header>
+    <nav>
+    <input type="checkbox" id="menu-toggle" />
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Meal Plans</a></li>
+        <li><a href="#">Recipes</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+
+    <main>
+        <!-- Daily Fitness Tip Generator -->
+        <section class="generator">
+            <h2>💡 Daily Fitness Tip</h2>
+            <div id="tip-box">Click the button to get a tip!</div>
+            <button id="tipBtn">Generate Tip</button>
+        </section>
+
+        <!-- Fitness Tricks Section -->
+        <section class="tips">
+            <h2>🏋️‍♂️ Fitness Tricks</h2>
+            <ul>
+                <li><strong>Stay Consistent:</strong> 20 minutes every day is better than 2 hours once a week.</li>
+                <li><strong>Hydrate Often:</strong> Drinking water boosts metabolism and performance.</li>
+                <li><strong>Mix It Up:</strong> Alternate cardio, strength, and flexibility workouts.</li>
+                <li><strong>Sleep Well:</strong> Recovery is just as important as training.</li>
+                <li><strong>Track Progress:</strong> Use a journal or app to see improvements.</li>
+                <li><strong>Warm Up:</strong> Always stretch or do light cardio before intense exercise.</li>
+                <li><strong>Don’t Skip Meals:</strong> Fuel your body with nutritious food post-workout.</li>
+            </ul>
+        </section>
+
+        <!-- Bulking Tips Section -->
+        <section class="bulking">
+            <h2>🔥 Bulking Tips</h2>
+            <ul>
+                <li><strong>Eat in a Caloric Surplus:</strong> Consume more calories than you burn daily.</li>
+                <li><strong>Focus on Protein:</strong> Aim for 1.6–2.2g of protein per kg of body weight.</li>
+                <li><strong>Train Heavy:</strong> Use progressive overload — increase weight over time.</li>
+                <li><strong>Don’t Just Eat Junk:</strong> Use clean bulking—prioritize whole foods, not just calories.</li>
+                <li><strong>Track Your Macros:</strong> Balance protein, carbs, and fats to support muscle growth.</li>
+                <li><strong>Sleep Matters:</strong> Recovery fuels growth—aim for 7–9 hours each night.</li>
+                <li><strong>Stay Consistent:</strong> Muscle gain takes time—stick to your plan.</li>
+                <li><strong>Minimize Cardio:</strong> Keep cardio low so it doesn’t burn your gains.</li>
+            </ul>
+        </section>
+
+        <!-- Bulking Meal Planner -->
+        <section class="meal-planner">
+            <h2>🍽️ Bulking Meal Planner</h2>
+            <div id="meal-plan">
+                Click below to generate a bulking meal plan!
+            </div>
+            <button id="mealBtn">Generate Meal Plan</button>
+        </section>
+
+        <!-- Custom Meal Plan Creator -->
+        <section class="custom-meal">
+            <h2>📝 Create Your Custom Bulking Meal Plan</h2>
+            <form id="customMealForm">
+                <label>Breakfast:</label><br />
+                <input type="text" id="breakfast" required /><br />
+
+                <label>Morning Snack:</label><br />
+                <input type="text" id="snack1" /><br />
+
+                <label>Lunch:</label><br />
+                <input type="text" id="lunch" required /><br />
+
+                <label>Afternoon Snack:</label><br />
+                <input type="text" id="snack2" /><br />
+
+                <label>Dinner:</label><br />
+                <input type="text" id="dinner" required /><br />
+
+                <label>Before Bed:</label><br />
+                <input type="text" id="bedtime" /><br />
+
+                <button type="submit">Save My Meal Plan</button>
+            </form>
+
+            <div id="customPlanDisplay"></div>
+
+            <div id="savedPlansList">
+                <h3>📋 Saved Meal Plans</h3>
+                <ul id="plansList"></ul>
+            </div>
+        </section>
+        <section class="testimonials">
+  <h2>What Our Clients Say</h2>
+  <div class="testimonial-container">
+    <div class="testimonial">
+      <img src="client1.jpg" alt="Client 1">
+      <blockquote>
+        <p>"This service exceeded my expectations!"</p>
+        <footer>- John Doe, CEO at Company</footer>
+      </blockquote>
+    </div>
+    <div class="testimonial">
+      <img src="client2.jpg" alt="Client 2">
+      <blockquote>
+        <p>"Highly professional and reliable team."</p>
+        <footer>- Jane Smith, Marketing Manager</footer>
+      </blockquote>
+    </div>
+    <div class="testimonial">
+      <img src="client3.jpg" alt="Client 3">
+      <blockquote>
+        <p>"A game-changer for our business operations."</p>
+        <footer>- Emily Johnson, Freelancer</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Fit. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
